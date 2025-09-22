@@ -1,0 +1,111 @@
+body {
+  background-color: #576E75;
+	color: #DCF9EB;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-family: Verdana;
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+}
+
+#name, #email {
+  min-width: 150px;
+}
+
+#age {
+  min-width: 200px;
+}
+
+.top {
+  margin: auto;
+  text-align: center;
+  width: 80%;
+  background-color: #35524A;
+  max-width: 800px;
+	border-radius: 10px 10px 0 0;
+}
+
+.survey {
+  background-color: #4E717E;
+  width: 80%;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	border-radius: 0 0 10px 10px;
+}
+
+.inline {
+  display: inline;
+  width: unset;
+  margin: 0 0.5em 0 0;
+  vertical-align: middle;
+}
+
+label, legend {
+  text-align: left;
+  font-size: 20px;
+  display: block;
+  margin: 0.5rem 0;
+  padding-bottom: 5px;
+  padding-top: 10px;
+}
+
+label[for="employee"], label[for="business"], label[for="newsletter"], label[for="t&c"] {
+  font-size: 18px;
+  padding-bottom: 0;
+  padding-top: 0;
+}
+
+select {
+  display: block;
+  min-height: 35px;
+	background-color: #66968a;
+	color: white;
+	border-radius: 5px;
+}
+
+textarea {
+  display: block;
+  min-height: 60px;
+  min-width: 300px;
+  color: grey;
+  max-width: 500px;
+  max-height: 100px;
+	background-color: #66968a;
+	color: white;
+	border-radius: 5px;
+	border-width: 0px;
+}
+
+input {
+  width: 100%;
+  min-height: 35px;
+	background-color: #66968a;
+	color: white;
+	border-radius: 5px;
+	border-width: 0px;
+}
+
+textarea::placeholder, input::placeholder {
+	color: white;
+}
+
+button {
+  padding: 5px;
+  border-radius: 10px;
+  width: 200px;
+  font-size: 30px;
+	background-color: #66968a;
+	color: white;
+	border-width: 0px;
+}
+
+fieldset {
+	border: none;
+}
